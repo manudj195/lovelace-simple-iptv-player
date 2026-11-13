@@ -39,7 +39,12 @@ type: plugin
 ```yaml
 type: custom:simple-iptv-player
 title: La mia TV
-height: 500px
+height: 85vh
+grid_options:
+  columns: 48
+  rows: 7
+view_layout:
+  position: main
 urls:
   - name: La7
     url: https://example.com/la7.m3u8
